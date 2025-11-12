@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChocoDelicias - Products</title>
+  <link rel="stylesheet" href="products.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="logo">ChocoDelicias<br><span>BAKERY</span></div>
+    <nav class="top_nav">
+      <a href="clientSide.html">🏠 Home</a>
+      <a href="#">Products</a>
+      <a href="#">About Us</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="products">
+    <h2 class="section-title">🍰 Our Delicious Products 🍫</h2>
+
+    <div class="product-container" id="productContainer">
+      <div class="product-card">
+        <img src="15.jpeg" alt= " Homemade Passion fruit Cake">
+        <h3>Homemade Passion fruit Cake</h3>
+        <p class="price">Rs 800,00</p>
+        <button class="buy-btn" onclick="buyProduct('')">Buy Now</button>
+      </div>
+
+      <div class="product-card">
+        <img src="23.jpeg" alt="2-tier Cake">
+        <h3>2-tier Cake</h3>
+        <p class="price">Rs 7000,00</p>
+        <button class="buy-btn" onclick="buyProduct('')">Buy Now</button>
+      </div>
+
+      <div class="product-card">
+        <img src="28.jpeg" alt="Classic Cake">
+        <h3>Classic Cake</h3>
+        <p class="price">Rs 1800,00</p>
+        <button class="buy-btn" onclick="buyProduct('')">Buy Now</button>
+      </div>
+
+      <div class="product-card">
+        <img src="27.jpeg" alt="Homemade Chocolate Cake">
+        <h3>Homemade Chocolate Cake</h3>
+        <p class="price">Rs 800,00</p>
+        <button class="buy-btn" onclick="buyProduct('')">Buy Now</button>
+      </div>
+    </div>
+
+    <button class="more-btn" id="moreBtn" onclick="showMoreProducts()">More Products 🍩</button>
+  </section>
+
+  <script>
+    function buyProduct(productName) {
+      alert("✅ " + productName + " added to cart!");
+    }
+
+    function showMoreProducts() {
+      const container = document.getElementById("productContainer");
+
+      // Mais produtos 
+      const moreProducts = [
+        { img: "5.jpg", name: "Cheese cake", price: "Rs 900,00" },
+        { img: "6.jpg", name: "Passion fruit musse", price: "R$ 15,00" },
+        { img: "7.jpg", name: "Tart", price: "R$ 12,00" },
+        { img: "9.jpg", name: "Fruit salad", price: "R$ 7,50" }
+      ];
+
+      // Adiciona dinamicamente os novos produtos
+      moreProducts.forEach(p => {
+        const card = document.createElement("div");
+        card.classList.add("product-card");
+        card.innerHTML = `
+          <img src="${p.img}" alt="${p.name}">
+          <h3>${p.name}</h3>
+          <p class="price">${p.price}</p>
+          <button class="buy-btn" onclick="buyProduct('${p.name}')">Buy Now</button>
+        `;
+        container.appendChild(card);
+      });
+
+      // Esconde o botão depois de carregar mais produtos
+      document.getElementById("moreBtn").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff5f7;
+}
+
+/* HEADER */
+.topbar {
+  background-color: #4b2c20;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.logo span {
+  display: block;
+  font-size: 14px;
+  font-weight: normal;
+  letter-spacing: 2px;
+}
+
+.top_nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.top_nav a:hover {
+  color: #f0c674;
+}
+
+/* PRODUCTS SECTION */
+.products {
+  background-color: #fff5f7;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 28px;
+  color: #4b2c20;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.product-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  width: 230px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product-card h3 {
+  color: #4b2c20;
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+.price {
+  color: #a45a3e;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.buy-btn {
+  background-color: #6b4226;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 15px;
+  transition: background 0.3s ease;
+}
+
+.buy-btn:hover {
+  background-color: #a45a3e;
+}
+
+/* MORE BUTTON */
+.more-btn {
+  margin-top: 40px;
+  background-color: transparent;
+  color: #6b4226;
+  border: 2px solid #6b4226;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.more-btn:hover {
+  background-color: #6b4226;
+  color: white;
+}

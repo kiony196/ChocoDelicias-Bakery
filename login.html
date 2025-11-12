@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - ChocoDelicias</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #ffecef;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: white;
+      padding: 35px 40px;
+      width: 380px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+
+    .card h2 {
+      color: #4b2c20;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0 3px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    .error {
+      color: red;
+      font-size: 0.9em;
+      margin-bottom: 5px;
+      text-align: left;
+    }
+
+    .btn-pink {
+      background: #ff9bb3;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 6px;
+      width: 100%;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 10px;
+    }
+
+    .btn-pink:hover {
+      background: #ff7997;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="card">
+  <h2>Login</h2>
+
+  <form id="regForm">
+
+    <input type="text" id="name" placeholder="Full Name">
+    <div class="error" id="nameError"></div>
+
+    <input type="text" id="email" placeholder="Email Address">
+    <div class="error" id="emailError"></div>
+
+    <input type="password" id="password" placeholder="Password">
+    <div class="error" id="passwordError"></div>
+
+    <input type="text" id="phone" placeholder="Phone Number (10 digits)">
+    <div class="error" id="phoneError"></div>
+
+    <button type="button" class="btn-pink" onclick="validateForm()">Submit</button>
+
+  </form>
+</div>
+
+<script>
+
+function validateForm() {
+  let valid = true;
+  document.querySelectorAll(".error").forEach(el => el.textContent = "");
+
+  let name = document.getElementById("name").value.trim();
+  if (name === "") {
+      document.getElementById("nameError").textContent = "Name is required.";
+      valid = false;
+  }
+
+  let email = document.getElementById("email").value;
+  let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailPattern.test(email)) {
+      document.getElementById("emailError").textContent = "Invalid email format.";
+      valid = false;
+  }
+
+  let password = document.getElementById("password").value;
+  let passPattern = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&]).{8,}$/;
+  if (!passPattern.test(password)) {
+      document.getElementById("passwordError").textContent =
+        "Must be 8+ chars, include uppercase, lowercase, number, and symbol.";
+      valid = false;
+  }
+
+  let phone = document.getElementById("phone").value;
+  if (!/^[0-9]{10}$/.test(phone)) {
+      document.getElementById("phoneError").textContent = "Phone must be exactly 10 digits.";
+      valid = false;
+  }
+
+  if (valid) {
+      alert("✅ Registered successfully!");
+  }
+}
+
+</script>
+
+</body>
+</html>

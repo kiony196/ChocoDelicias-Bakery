@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChocoDelicias Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">🍫 Choco Delicias - Bakery</div>
+        <nav class="top_nav">
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Login</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <a href="#home">🏠 Home</a>
+            <a href="#orders">📦 Orders</a>
+            <a href="#customers">👥 Customers</a>
+            <a href="#analytics">📊 Analytics</a>
+            <a href="#settings">⚙️ Settings</a>
+        </aside>
+
+        <main class="content">
+            <!-- HOME -->
+            <section id="home">
+                <h2>Recent Placements</h2>
+                <div class="cards">
+                    <div class="card">
+                        <h3>Sales Today</h3>
+                        <p>Rs 57.520</p>
+                    </div>
+                    <div class="card">
+                        <h3>Orders</h3>
+                        <p>34</p>
+                    </div>
+                    <div class="card">
+                        <h3>Clients</h3>
+                        <p>1250</p>
+                    </div>
+                    <div class="card">
+                        <h3>Products</h3>
+                        <p>55</p>
+                    </div>
+                    <div class="card">
+                        <h3>Top Product</h3>
+                        <p>Chocolate Cake 🍰</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ORDERS -->
+            <section id="orders">
+                <h2>📦 Orders</h2>
+                <table class="table">
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr>
+                        <td>A1234</td>
+                        <td>Madalena</td>
+                        <td>November 22, 2025</td>
+                        <td class="status-pending">Pending</td>
+                    </tr>
+                    <tr>
+                        <td>A1233</td>
+                        <td>Joyce</td>
+                        <td>April 9, 2024</td>
+                        <td class="status-completed">Completed</td>
+                    </tr>
+                    <tr>
+                        <td>A1231</td>
+                        <td>Mussagy</td>
+                        <td>April 8, 2024</td>
+                        <td class="status-completed">Completed</td>
+                    </tr>
+                    <tr>
+                        <td>A1230</td>
+                        <td>Wamine</td>
+                        <td>April 7, 2024</td>
+                        <td class="status-completed">Completed</td>
+                    </tr>
+                </table>
+            </section>
+
+            <!-- CUSTOMERS -->
+            <section id="customers">
+                <h2>👥 Customers</h2>
+                <table class="table">
+                    <tr>
+                        <th>Customer ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                    </tr>
+                    <tr>
+                        <td>C1234</td>
+                        <td>Gloria Mascarenhas-CEO</td>
+                        <td>mascarenhasgloria@gmail.com</td>
+                        <td>876420908</td>
+                    </tr>
+                    <tr>
+                        <td>C1233</td>
+                        <td>kiony Mascarenhas</td>
+                        <td>kionydalena@gmail.com</td>
+                        <td>846249847</td>
+                    </tr>
+                    <tr>
+                        <td>C1232</td>
+                        <td>Yumalay Mascarenhas</td>
+                        <td>yuma@gmail.com</td>
+                        <td>834565809</td>
+                    </tr>
+                    <tr>
+                        <td>C1231</td>
+                        <td>Wamine Mascarenhas</td>
+                        <td>wamy@gmail.com</td>
+                        <td>876576898</td>
+                    </tr>
+                </table>
+            </section>
+
+            <!-- ANALYTICS -->
+            <section id="analytics">
+                <h2>Analytics</h2>
+                <div class="analytics-box">
+                    <img src="analystics.png" alt="Analytics Chart">
+                </div>
+            </section>
+
+            <section id="settings">
+                <h2>Settings</h2>
+                <div class="settings-box">
+                    <div><span>Change Password</span></div>
+                    <div><span>Notifications</span> <input type="checkbox" checked></div>
+                    <div><span>Dark Mode</span> <input type="checkbox"></div>
+                    <div><span>Language</span>
+                        <select>
+                            <option>English</option>
+                            <option>Português</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        &copy; 2025 ChocoDelicias Dashboard
+    </footer>
+</body>
+
+</html>
